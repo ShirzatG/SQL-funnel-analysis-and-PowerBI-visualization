@@ -91,6 +91,34 @@ The Power BI dashboard connects directly to the PostgreSQL database and visualiz
 | **Trends** | Weekly and monthly acquisition and conversion over time |
 | **Abandonment** | Payment abandonment rate by device and segment |
 
+### Preview
+
+**Funnel Overview**
+<img width="2782" height="1575" alt="Screenshot 2026-06-10 200529" src="https://github.com/user-attachments/assets/a1e569cb-cb17-43f5-83d4-6384ab83a872" />
+
+
+**Segmentation**
+<img width="2787" height="1571" alt="Screenshot 2026-06-10 200559" src="https://github.com/user-attachments/assets/b8bf607b-9747-4fbf-b11e-e4344ae0cc3a" />
+
+
+**Trends**
+<img width="2787" height="1578" alt="Screenshot 2026-06-10 200617" src="https://github.com/user-attachments/assets/f6df45b6-8beb-44ea-8b0e-beddfbeb205f" />
+
+
+**Abandonment**
+<img width="2780" height="1583" alt="Screenshot 2026-06-10 200631" src="https://github.com/user-attachments/assets/53b3f2dd-f7cb-4691-93be-1cd05c16b703" />
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 💡 Key SQL Concepts Used
 
